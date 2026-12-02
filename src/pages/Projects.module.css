@@ -27,6 +27,23 @@
   flex-direction: column;
 }
 
+.thumbnail {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  margin-bottom: 1.5rem;
+}
+
+/* Show the whole image, for screenshots too wide to crop */
+.thumbnail.fit {
+  object-fit: contain;
+  object-position: center;
+  background-color: #30302e;
+}
+
 .card h3 {
   color: var(--text-primary);
   margin-bottom: 1rem;

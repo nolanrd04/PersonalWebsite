@@ -49,7 +49,7 @@ export default function Polygon() {
           <div className={styles.infoBox}>
             <h3>Try It Out</h3>
             <p>
-              Polygon is playable now! Jump into the demo and see how long you can survive. Can you defeat the boss and master all the upgrades?
+              Polygon is playable now! Jump into the demo and see how long you can survive. Can you defeat the boss and master all the upgrades? Scroll to the top to view the link.
             </p>
           </div>
         </div>

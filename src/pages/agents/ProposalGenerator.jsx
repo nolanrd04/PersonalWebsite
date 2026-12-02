@@ -38,7 +38,7 @@ const features = [
   },
   {
     title: '7. Final Bid',
-    image: `${dir}/Screenshot 2026-09-26 120041.png`,
+    image: `${dir}/Screenshot 2026-12-02 123551.png`,
     description: 'The manager finalizes its bid with the confidence band.',
   },
 ];

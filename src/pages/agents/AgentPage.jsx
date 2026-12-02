@@ -3,7 +3,8 @@ import styles from '../PromptHub.module.css';
 import agentStyles from './AgentPage.module.css';
 
 // Each feature can have a single `image`, several `images`, and/or extra `content`
-// (any JSX) that is shown full width underneath the text.
+// (any JSX) that is shown full width underneath the text. Set `narrow` for small
+// screenshots so they aren't stretched.
 export default function AgentPage({ title, tagline, description, features = [] }) {
   return (
     <div className={styles.promptHub}>
@@ -29,7 +30,9 @@ export default function AgentPage({ title, tagline, description, features = [] }
                     className={`${styles.feature} ${index % 2 === 1 ? styles.reversed : ''}`}
                   >
                     {images.length > 0 && (
-                      <div className={agentStyles.imageStack}>
+                      <div
+                        className={`${agentStyles.imageStack} ${feature.narrow ? agentStyles.narrow : ''}`}
+                      >
                         {images.map((src, i) => (
                           <div key={src} className={styles.imageWrapper}>
                             <img

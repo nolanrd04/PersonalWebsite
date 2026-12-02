@@ -12,6 +12,11 @@
   order: 1;
 }
 
+.narrow > * {
+  max-width: 240px;
+  align-self: center;
+}
+
 .content {
   margin-top: 2rem;
 }
